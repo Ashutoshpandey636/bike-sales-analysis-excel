@@ -6,7 +6,7 @@ An interactive Bike Sales Analysis dashboard built using Microsoft Excel. This p
 
 ## Dashboard Preview
 
-![Bike Sales Dashboard](bike-sales-dashboard.png)
+![Bike Sales Dashboard](screenshots/bike-sales-dashboard.png)
 
 ## Project Objectives
 - Analyze customer purchasing behaviour.
